@@ -21,6 +21,8 @@ You can also customize which entities and what banner style they should use. The
 * [radius] - The range of which players can see the entity banner from the entity's death position.
 
 Here are the built-in entity triggers:
-* [text](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/bosses.json)
-* [text](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/ender_dragon.json)
-* [text](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/wither.json)
+* [bosses.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/bosses.json)
+* [ender_dragon.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/ender_dragon.json)
+* [wither.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/wither.json)
+
+You can leave values empty to use default.
