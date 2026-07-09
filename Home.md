@@ -6,8 +6,8 @@ You can view all possible values for the banner style [here](https://github.com/
 # Triggers
 Likewise, triggers run from the server and chooses a specific banner style from the client to use.
 * Campfires uses the [campfire_lit.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/smb_styles/campfire_lit.json) banner style
-* Bosses uses the [entity_felled](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/smb_styles/entity_felled.json) banner style
-* Special bosses like the Ender Dragon uses the [dragon_felled](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/smb_styles/dragon_felled.json) banner style
+* Bosses uses the [entity_felled.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/smb_styles/entity_felled.json) banner style
+* Special bosses like the Ender Dragon uses the [dragon_felled.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/smb_styles/dragon_felled.json) banner style
 
 You can toggle each banner style from the client config. 
 
