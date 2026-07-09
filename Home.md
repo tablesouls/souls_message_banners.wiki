@@ -14,13 +14,13 @@ You can toggle each banner style from the client config.
 ## Custom entity fallen triggers
 You can also customize which entities and what banner style they should use. These are found inside data/<namespace>/smb_entities/[arbitrary_name].json. 
 
-# [targets] - Entities or entity type tags that the entity fallen banner should appear
-# [style] - Resource name of the banner style
-# [priority] - Priority order over other entity fallen triggers
-# [dimension] - Should the message appear to all players in a dimension. Overrides radius
-# [radius] - The range of which players can see the entity banner from the entity's death position.
+* [targets] - Entities or entity type tags that the entity fallen banner should appear
+* [style] - Resource name of the banner style
+* [priority] - Priority order over other entity fallen triggers
+* [dimension] - Should the message appear to all players in a dimension. Overrides radius
+* [radius] - The range of which players can see the entity banner from the entity's death position.
 
 Here are the built-in entity triggers:
-# [text](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/bosses.json)
-# [text](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/ender_dragon.json)
-# [text](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/wither.json)
+* [text](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/bosses.json)
+* [text](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/ender_dragon.json)
+* [text](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/wither.json)
