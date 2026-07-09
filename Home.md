@@ -1,8 +1,9 @@
 # Banner Styles
-Much of the message banner can be customized, and they are registered via banner styles that are found inside assets/<namespace>/smb_styles/[banner_style].json. 
+Much of the message banner can be customized, and they are registered via banner styles that are found inside `assets/<namespace>/smb_styles/[banner_style].json`. 
 
 You can view all possible values for the banner style [here](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/smb_styles/default.json).
 
+You may also modify existing text of a banner style by editing the [lang file](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/lang/en_us.json).
 # Triggers
 Likewise, triggers run from the server and chooses a specific banner style from the client to use.
 * Campfires uses the [campfire_lit.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/smb_styles/campfire_lit.json) banner style
@@ -12,7 +13,7 @@ Likewise, triggers run from the server and chooses a specific banner style from 
 You can toggle each banner style from the client config. 
 
 ## Custom entity fallen triggers
-You can also customize which entities and what banner style they should use. These are found inside data/<namespace>/smb_entities/[arbitrary_name].json. 
+You can also customize which entities and what banner style they should use. These are found inside `data/<namespace>/smb_entities/[arbitrary_name].json`. 
 
 * [targets] - Entities or entity type tags that the entity fallen banner should appear
 * [style] - Resource name of the banner style
