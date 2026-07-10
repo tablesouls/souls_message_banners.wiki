@@ -17,9 +17,9 @@ You can also customize which entities and what banner style they should use. The
 
 * [targets] - Entities or entity type tags that the entity fallen banner should appear
 * [style] - Resource name of the banner style
-* [priority] - Priority order over other entity fallen triggers
-* [dimension] - Should the message appear to all players in a dimension. Overrides radius
-* [radius] - The range of which players can see the entity banner from the entity's death position.
+* [priority] (default: 0) - Priority order over other entity fallen triggers
+* [dimension] (default: false) - Should the message appear to all players in a dimension. Overrides radius
+* [radius] (default: 32)- The range of which players can see the entity banner from the entity's death position.
 
 Here are the built-in entity triggers:
 * [bosses.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/bosses.json)
