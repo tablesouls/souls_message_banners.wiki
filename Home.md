@@ -6,6 +6,7 @@ You can view all possible values for the banner style [here](https://github.com/
 You may also modify existing text of a banner style by editing the [lang file](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/lang/en_us.json).
 # Triggers
 Likewise, triggers run from the server and chooses a specific banner style from the client to use.
+
 * Campfires uses the [campfire_lit.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/smb_styles/campfire_lit.json) banner style
 * Bosses uses the [entity_felled.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/smb_styles/entity_felled.json) banner style
 * Special bosses like the Ender Dragon uses the [dragon_felled.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/smb_styles/dragon_felled.json) banner style
@@ -27,3 +28,9 @@ Here are the built-in entity triggers:
 * [wither.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/wither.json)
 
 You can leave values empty to use default.
+
+While there are limited triggers, you can send message banners to players via commands or kubejs methods.
+
+`/souls_message_banners [text] [banner_style_id]`
+
+`MessageBannerAPI.send(player, "text", "souls_message_banners:default")`
