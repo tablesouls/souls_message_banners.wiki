@@ -13,13 +13,14 @@ Likewise, triggers run from the server and chooses a specific banner style from 
 
 You can toggle each banner style from the client config. 
 
-## Custom entity fallen triggers
+## Custom entity felled triggers
 You can also customize which entities and what banner style they should use. These are found inside `data/<namespace>/smb_entities/[arbitrary_name].json`. 
 
-* [targets] - Entities or entity type tags that the entity fallen banner should appear
+* [targets] - Entities or entity type tags that the entity felled banner should appear
 * [style] - Resource name of the banner style
-* [priority] (default: 0) - Priority order over other entity fallen triggers
-* [dimension] (default: false) - Should the message appear to all players in a dimension. Overrides radius
+* [priority] (default: 0) - Priority order over other entity felled triggers
+* [killer] (default: false) - Should the message appear to only the killer of mob. Overrides dimension & radius.
+* [dimension] (default: false) - Should the message appear to all players in a dimension. Overrides radius.
 * [radius] (default: 32)- The range of which players can see the entity banner from the entity's death position.
 
 Here are the built-in entity triggers:
