@@ -19,7 +19,7 @@ You can also customize which entities and what banner style they should use. The
 * [targets] - Entities or entity type tags that the entity felled banner should appear
 * [style] - Resource name of the banner style
 * [priority] (default: 0) - Priority order over other entity felled triggers
-* [killer] (default: false) - Should the message appear to only the killer of mob. Overrides dimension & radius.
+* [killer] (default: false) - Should the message appear to only the killer of entity. Overrides dimension & radius.
 * [dimension] (default: false) - Should the message appear to all players in a dimension. Overrides radius.
 * [radius] (default: 32)- The range of which players can see the entity banner from the entity's death position.
 
