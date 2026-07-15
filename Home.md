@@ -35,7 +35,7 @@ You can leave values empty to use default.
 Targets can either be an entity id, entity type tag, or regex. Here are some examples:
 * `minecraft:ender_dragon` - An entity id
 * `#forge:bosses` - Entity type tag
-* `minecraft:.*` - Regex to select all minecraft entities
+* `minecraft:.*` - Regex to select all `minecraft` namespace entities
 * `.*` - Regex to select all entities
 
 ### Apotheosis support
