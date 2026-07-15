@@ -28,6 +28,7 @@ Here are the built-in entity triggers:
 * [bosses.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/bosses.json)
 * [ender_dragon.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/ender_dragon.json)
 * [wither.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/wither.json)
+
 (tip: if you have the Field Guide mod, you may use the #fieldguide:bosses tag to include more modded bosses)
 You can leave values empty to use default.
 
