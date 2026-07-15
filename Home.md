@@ -16,7 +16,8 @@ You can toggle each banner style from the client config.
 ## Custom entity felled triggers
 You can also customize which entities and what banner style they should use. These are found inside `data/<namespace>/smb_entities/[arbitrary_name].json`. 
 
-* [targets] - Entities or entity type tags that the entity felled banner should appear
+* [targets] - List of entities where the banner should appear
+* [apotheosis_rarities] - List of apotheosis entity rarities (Requires Apotheosis mod)
 * [style] - Resource name of the banner style
 * [priority] (default: 0) - Priority order over other entity felled triggers
 * [killer] (default: false) - Should the message appear to only the killer of entity. Overrides dimension & radius.
@@ -27,10 +28,32 @@ Here are the built-in entity triggers:
 * [bosses.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/bosses.json)
 * [ender_dragon.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/ender_dragon.json)
 * [wither.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/data/souls_message_banners/smb_entities/wither.json)
-
 (tip: if you have the Field Guide mod, you may use the #fieldguide:bosses tag to include more modded bosses)
-
 You can leave values empty to use default.
+
+### Targets
+Targets can either be an entity id, entity type tag, or regex. Here are some examples:
+* `minecraft:ender_dragon` - An entity id
+* `#forge:bosses` - Entity type tag
+* `minecraft:.*` - Regex to select all minecraft enti# ties
+* `.*` - Regex to select all entities
+
+### Apotheosis support
+You can make a message banner appear only if an entity has an apotheosis rarity; in other words, apotheosis bosses.
+
+This example will show a custom banner to all entities with uncommon rarity.
+```
+{
+	"targets": [".*"],
+	"apotheosis_rarities": [
+		"apotheosis:uncommon"
+	],
+	"message": {
+		"translate": "UNCOMMON RARITY KILLED"
+	},
+	"style": "souls_message_banners:apotheosis_felled"
+}
+```
 
 While there are limited triggers, you can send message banners to players via commands or kubejs methods.
 
