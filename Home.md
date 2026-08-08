@@ -47,7 +47,8 @@ You can view all built in triggers [here](https://github.com/tablesouls/souls_me
 
 ## Trigger Targets
 Certain triggers utilize a specific list of targets, see below.
-* `target_entities` - For types that utilize entitiesa
+* `target_entities` - For types that utilize entities
+* `target_players` - For types that utilize players
 * `target_blocks` - For types that utilize blocks
 * `targets` - For special types such as raid status
 
