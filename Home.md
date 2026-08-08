@@ -1,7 +1,6 @@
 # Banner Styles
 Much of the message banner can be customized, and they are registered via banner styles that are found inside `assets/<namespace>/smb_styles/[banner_style].json`. 
 
-* Campfires uses the [campfire_lit.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/smb_styles/campfire_lit.json) banner style
 * Bosses uses the [entity_felled.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/smb_styles/entity_felled.json) banner style
 * Special bosses like the Ender Dragon uses the [dragon_felled.json](https://github.com/tablesouls/souls_message_banners/blob/master/src/main/resources/assets/souls_message_banners/smb_styles/dragon_felled.json) banner style
 
