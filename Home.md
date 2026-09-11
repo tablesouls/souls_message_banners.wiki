@@ -40,9 +40,9 @@ You can view all built in triggers [here](https://github.com/tablesouls/souls_me
 * `player_spawned` - After a player spawns
 * `player_set_spawn` - After a player set a new spawn point
 * `block_state_changed_on_interact` - After a block changes state when player has interacted with it
-* `waystone_activation` - After a waystone has been activated
-* `bonfire_lit` - After a bonfire has been lit
 * `raid_status` - After a raid has ended
+* `waystones:waystone_activated` - After a waystone has been activated
+* `bonfires:bonfire_lit` - After a bonfire has been lit
 
 ## Trigger Targets
 Certain triggers utilize a specific list of targets, see below.
